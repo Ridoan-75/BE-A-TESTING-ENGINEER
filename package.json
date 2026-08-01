@@ -1,0 +1,23 @@
+{
+  "name": "be-a-testing-engineer",
+  "version": "1.0.0",
+  "description": "Welcome to **Be a Testing Engineer!**",
+  "main": "index.js",
+  "license": "MIT",
+  "scripts": {
+    "test": "vitest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ridoan-75/BE-A-TESTING-ENGINEER.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Ridoan-75/BE-A-TESTING-ENGINEER/issues"
+  },
+  "homepage": "https://github.com/Ridoan-75/BE-A-TESTING-ENGINEER#readme",
+  "devDependencies": {
+    "vitest": "^4.1.10"
+  }
+}
