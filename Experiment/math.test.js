@@ -41,3 +41,24 @@ it("should provide correct sum if an array numeric string is provided", () => {
   //   Assertion
   expect(result).toBe(expectedResult);
 });
+
+
+
+// Test 4: Throw an error
+it("should throw an error if no arguments are provided", () => {
+
+  const resultFn = () => {
+    add()
+  }
+  expect(resultFn).toThrow();
+});
+ 
+
+// Test 5: Throw an error
+it("should throw an error if multiple arguments are provided", () => {
+
+  const resultFn = () => {
+    add(1, 2, 3)
+  }
+  expect(resultFn).toThrow(/is not iterable/i);
+});
