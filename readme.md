@@ -101,6 +101,12 @@ After completing this course, you will be able to:
 
 ---
 
+# 🛠️ Further Practice
+
+- [Agent QA](https://github.com/vostride/agent-qa) — The self-improving QA agent for software teams. Use natural-language web and mobile tests to practice application-level test automation, with persistent test memory and self-healing flows.
+
+---
+
 # 🚀 Let's Begin!
 
 > **"Good tests don't just find bugs—they build confidence."**
